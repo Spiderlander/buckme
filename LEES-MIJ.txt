@@ -1,0 +1,27 @@
+BuckMe: app + online database (Supabase, gratis)
+
+A. DATABASE AANMAKEN (eenmalig, ongeveer 5 minuten)
+1. Ga naar supabase.com, maak een gratis account en kies "New project" (regio bv. Frankfurt, kies een databasewachtwoord).
+2. Open links "SQL Editor", plak de inhoud van supabase-setup.sql en klik Run.
+3. Ga naar Authentication > Providers > Email en zet "Confirm email" UIT (anders moet je bij elke registratie eerst een mail bevestigen).
+4. Ga naar Project Settings > API (of knop "Connect"). Kopieer de "Project URL" en de "anon / publishable" key.
+   Gebruik NOOIT de service_role key.
+5. Open config.js en plak de URL en key tussen de aanhalingstekens.
+
+B. APP ONLINE ZETTEN
+1. Upload ALLE bestanden naar je GitHub-repo (index.html, config.js, sw.js, manifest.webmanifest, supabase-setup.sql en de map icons). Vervang de oude.
+2. Repo > Settings > Pages > Branch main, map / (root).
+3. Open https://JOUWNAAM.github.io/jouw-repo/ in Chrome op je gsm > menu > "App installeren".
+4. Tik in de app op "Account maken". Vanaf nu staat je geld online en kun je op elk toestel inloggen.
+
+Handig om te weten:
+- De anon key mag publiek zijn: de beveiliging zit in de regels uit supabase-setup.sql (elke gebruiker ziet alleen zijn eigen rij).
+- Zonder internet werkt de app gewoon; wijzigingen worden later gesynchroniseerd.
+- Gebruik je twee toestellen tegelijk, dan wint de laatste wijziging.
+- Het geld in BuckMe is virtueel, er is geen echte bank aan gekoppeld.
+
+NIEUW in deze versie
+- Doelen bewerken: tik op het potloodje (✎) bij een doel om naam, icoon, streefbedrag en deadline aan te passen.
+- Deadline (optioneel): de app berekent hoeveel je ongeveer per maand moet sparen en toont een waarschuwing als de deadline voorbij is.
+- Confetti als je een doel bereikt.
+- Back-up maken / laden: bewaar al je gegevens als .json-bestand en zet ze later terug (ook handig om van toestel te wisselen zonder account).
